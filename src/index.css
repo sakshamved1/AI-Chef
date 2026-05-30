@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: lightgrey;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+}
+
+.navbar img {
+  width: 150px;
+  padding: 10px;
+}
+
+.navbar h1 {
+  font-family: sans-serif;
+}
+
+.form-fields {
+  margin: 0px 4px;
+  padding: 20px;
+}
+
+.form-fields input {
+  padding: 10px;
+  width: 70%;
+  margin: 12px;
+  border-radius: 10px;
+  outline: none;
+  border: 1px solid grey;
+}
+.form-fields button {
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  border: none;
+}
+
+.ingredient-container {
+  margin: 0px 50px;
+  font-family: sans-serif;
+}
+
+.Recipe-container {
+  display: flex;
+  margin: 50px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: rgb(192, 187, 180);
+}
+
+.Recipe-container button {
+  margin: 20px 60px;
+  padding: 20px;
+  background-color: rgb(187, 77, 37);
+  color: white;
+  border-radius: 4px;
+}
+
+.recipe-container {
+  margin: 10px 30px;
+  font-family: sans-serif;
+}
+
+.skeleton {
+  background: #e5e5e5;
+  border-radius: 8px;
+  animation: pulse 1.5s infinite;
+}
+
+.title {
+  height: 32px;
+  margin-bottom: 1rem;
+}
+
+.line {
+  height: 16px;
+  margin-bottom: 0.75rem;
+}
+
+.short {
+  width: 60%;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.dark-mode-toggle {
+  margin-left: 40px;
+  flex-direction: column;
+  background-color: black;
+  border: none;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+  
+}
+
+
+.theme-switch {
+  width: 64px;
+  height: 34px;
+  border: none;
+  border-radius: 999px;
+  background: #d1d5db;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.theme-switch.active {
+  background: #374151;
+}
+
+.slider {
+  width: 28px;
+  height: 28px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: transform 0.3s ease;
+}
+
+.theme-switch.active .slider {
+  transform: translateX(30px);
+}
